@@ -62,6 +62,7 @@ section h2:first-child { margin-top:0; }
 .project-page p  { line-height:1.5; }
 .project-page pre { overflow-x:auto; }
 .project-authors { margin:0 0 4px; color:$text; line-height:1.4; }
+.project-author-note { margin:0 0 2px; color:$muted; font-size:13px; }
 .project-affiliations { margin:0 0 2px; color:$muted; font-size:14px; }
 .project-venue { margin:10px 0 12px; color:$title; }
 .project-hero { display:grid; grid-template-columns:minmax(0,1fr) 300px; align-items:start; gap:28px; margin:10px 0 0; }
