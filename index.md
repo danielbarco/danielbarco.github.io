@@ -55,7 +55,8 @@ I'm based in {{ site.author.location }}.
 <article class="highlight-item highlight-item--paper">
 <div class="highlight-copy">
 <h3>Projected Energy Matching for Generative 3D Priors</h3>
-<p class="highlight-authors"><span class="author-me">Daniel Barco</span>, Michal Balcerak, Suprosanna Shit, Philipp Denzel, Chinmay Prabhakar, Bjoern Menze, Frank-Peter Schilling</p>
+<p class="highlight-authors"><span class="author-me">Daniel Barco</span>, Michal Balcerak, Suprosanna Shit, Philipp Denzel, Chinmay Prabhakar, Bjoern Menze<sup>†</sup>, Frank-Peter Schilling<sup>†</sup></p>
+<p class="author-note"><sup>†</sup> equal advising.</p>
 <p class="highlight-links"><strong>ICLR 2027</strong> / <a href="{{ '/projected-energy-matching/' | relative_url }}">Project</a> / <a href="https://openreview.net/pdf?id=tKtFDcetwK">Paper</a> / <a href="https://openreview.net/forum?id=tKtFDcetwK">OpenReview</a></p>
 </div>
 <a class="highlight-figure" href="{{ '/projected-energy-matching/' | relative_url }}"><img src="{{ '/assets/img/pem-teaser.png' | relative_url }}" alt="A flow teacher's velocity field projected onto a scalar energy landscape"></a>
