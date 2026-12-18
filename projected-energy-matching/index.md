@@ -2,7 +2,8 @@
 layout: project
 title: "Projected Energy Matching for Generative 3D Priors"
 description: "A frozen velocity-field teacher stabilizes energy-based model training, scaling EBMs to 3D CT generation and zero-shot sparse-view CBCT reconstruction."
-authors: '<span class="author-me">Daniel Barco</span><sup>1,2</sup>, Michal Balcerak<sup>1</sup>, Suprosanna Shit<sup>1</sup>, Philipp Denzel<sup>2</sup>, Chinmay Prabhakar<sup>1</sup>, Bjoern Menze<sup>1</sup>, Frank-Peter Schilling<sup>2</sup>'
+authors: '<span class="author-me">Daniel Barco</span><sup>1,2</sup>, Michal Balcerak<sup>1</sup>, Suprosanna Shit<sup>1</sup>, Philipp Denzel<sup>2</sup>, Chinmay Prabhakar<sup>1</sup>, Bjoern Menze<sup>1†</sup>, Frank-Peter Schilling<sup>2†</sup>'
+author_note: '<sup>†</sup> equal advising.'
 affiliations: '<sup>1</sup>University of Zurich &nbsp; <sup>2</sup>ZHAW Zurich University of Applied Sciences'
 venue: ICLR 2027
 actions:
