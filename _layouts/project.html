@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <script>window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };</script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body class="project-body">
+    <nav class="project-topbar"><a href="{{ '/' | relative_url }}">← {{ site.author.name }}</a></nav>
+    <main class="project-page">
+      <h1>{{ page.title }}</h1>
+
+      <div class="project-hero">
+        <div class="project-hero-main">
+        {% if page.authors %}<p class="project-authors">{{ page.authors }}</p>{% endif %}
+        {% if page.affiliations %}<p class="project-affiliations">{{ page.affiliations }}</p>{% endif %}
+        {% if page.venue %}<p class="project-venue"><strong>{{ page.venue }}</strong></p>{% endif %}
+        {% if page.actions %}
+      <div class="project-actions">
+        {% for a in page.actions %}
+        <a class="project-action" href="{{ a.url }}">
+          <span class="project-action-icon project-action-icon--text">{{ a.icon }}</span>
+          <span><strong>{{ a.name }}</strong><small>{{ a.sub }}</small></span>
+        </a>
+        {% endfor %}
+      </div>
+        {% endif %}
+        {% if page.tldr %}<p class="project-tldr"><strong>TL;DR</strong> — {{ page.tldr }}</p>{% endif %}
+        </div>
+        {% if page.hero_video %}
+        <figure class="project-hero-video">
+          <video src="{{ page.hero_video.src | relative_url }}" poster="{{ page.hero_video.poster | relative_url }}" autoplay loop muted playsinline aria-label="{{ page.hero_video.alt }}"></video>
+          <figcaption>{{ page.hero_video.caption }}</figcaption>
+        </figure>
+        {% endif %}
+      </div>
+
+      {{ content }}
+
+      {% if page.bibtex %}
+      <h2>Citation</h2>
+      <pre><code>{{ page.bibtex }}</code></pre>
+      {% endif %}
+    </main>
+    <footer class="project-footer"><small>© {{ 'now' | date: '%Y' }} {{ site.author.name }}</small></footer>
+  </body>
+</html>

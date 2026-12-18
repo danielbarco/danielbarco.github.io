@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></h1>
+        {% if site.author.photo %}<img class="profile-photo" src="{{ site.author.photo | relative_url }}" alt="{{ site.author.name }}">{% endif %}
+        <p>{{ site.description }}</p>
+      </header>
+      <section>
+        {{ content }}
+      </section>
+      <footer>
+        <p><small>© {{ 'now' | date: '%Y' }} {{ site.author.name }} · Last updated: {{ site.time | date: '%b %-d, %Y' }}</small></p>
+      </footer>
+    </div>
+  </body>
+</html>

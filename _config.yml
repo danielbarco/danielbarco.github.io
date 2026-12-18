@@ -1,0 +1,21 @@
+title: Daniel Barco
+description: Energy-Based Models · Generative Modeling · Medical Imaging
+url: "https://danielbarco.ch"
+baseurl: ""
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+
+# Sidebar profile
+author:
+  name: Daniel Barco
+  photo: /assets/img/profile.jpg
+  email: "baoc[at]zhaw.ch"
+  location: Winterthur, Switzerland
+  links:
+    - { name: Google Scholar, url: "https://scholar.google.com/" }   # TODO: your profile URL
+    - { name: GitHub,         url: "https://github.com/danielbarco" }
+    - { name: LinkedIn,       url: "https://www.linkedin.com/in/barcodaniel/" }
+  docs: []                     # e.g. - { name: CV, url: /assets/docs/CV.pdf }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
